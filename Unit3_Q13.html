@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions and Variables</title>
+</head>
+
+<body>
+
+<h2>JavaScript Functions and Variable Types</h2>
+
+<p>
+JavaScript functions are reusable blocks of code
+that perform a specific task.
+Variables are used to store data values.
+</p>
+
+<script>
+/* Function definition */
+function calculateSum(num1, num2) {
+    let sum = num1 + num2;
+    return sum;
+}
+
+/* var example */
+var studentName = "Sachi Nayak";
+
+/* let example */
+let age = 18;
+
+/* const example */
+const college = "Rungta International Skills University";
+
+/* Function call */
+let result = calculateSum(15, 25);
+
+/* Output */
+document.write("<b>Student Name:</b> " + studentName + "<br>");
+document.write("<b>Age:</b> " + age + "<br>");
+document.write("<b>College:</b> " + college + "<br>");
+document.write("<b>Sum using function:</b> " + result + "<br>");
+
+/* Explanation */
+document.write("<p>");
+document.write("The var keyword has function scope, ");
+document.write("let has block scope, and const is used ");
+document.write("for values that should not be changed.");
+document.write("</p>");
+</script>
+
+</body>
+</html>

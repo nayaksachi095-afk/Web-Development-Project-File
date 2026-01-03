@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show and Hide</title>
+    <style>
+        body {
+            background: radial-gradient(circle, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            font-family: Verdana;
+            padding: 40px;
+        }
+
+        #content {
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 15px;
+        }
+
+        button {
+            padding: 10px 25px;
+            border-radius: 20px;
+            border: none;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Show & Hide DOM Example</h1>
+<p>This example demonstrates how elements can be shown or hidden dynamically.</p>
+
+<button onclick="toggle()">Show / Hide Explanation</button>
+
+<div id="content">
+    <p>
+        JavaScript DOM manipulation allows developers to control visibility
+        of web page elements, improving interactivity and user experience.
+    </p>
+</div>
+
+<script>
+function toggle() {
+    let x = document.getElementById("content");
+    if (x.style.display === "none") {
+        x.style.display = "block";
+    } else {
+        x.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

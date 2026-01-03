@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Types of CSS</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .internal {
+            color: green;
+            font-size: 18px;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Types of CSS</h1>
+
+    <p style="color:red; font-weight:bold;">
+        This paragraph uses Inline CSS.
+    </p>
+
+    <p class="internal">
+        This paragraph uses Internal CSS defined inside the style tag.
+    </p>
+
+    <p class="external">
+        This paragraph uses External CSS from another file.
+    </p>
+
+</body>
+</html>

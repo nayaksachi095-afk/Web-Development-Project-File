@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canvas Glitter Effect</title>
+    <style>
+        body {
+            background: black;
+            text-align: center;
+            color: white;
+        }
+
+        canvas {
+            border: 2px solid white;
+            margin-top: 20px;
+            box-shadow: 0 0 20px cyan;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>✨ Glitter Canvas Animation ✨</h1>
+<p>
+    This canvas demonstrates basic drawing and animation using JavaScript.
+</p>
+
+<canvas id="c" width="400" height="200"></canvas>
+
+<script>
+let c = document.getElementById("c");
+let ctx = c.getContext("2d");
+
+function draw() {
+    ctx.clearRect(0,0,400,200);
+    for(let i=0;i<30;i++){
+        ctx.fillStyle = "hsl(" + Math.random()*360 + ",100%,70%)";
+        ctx.beginPath();
+        ctx.arc(Math.random()*400, Math.random()*200, 3, 0, Math.PI*2);
+        ctx.fill();
+    }
+}
+
+setInterval(draw, 300);
+</script>
+
+</body>
+</html>

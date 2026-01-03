@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: Arial;
+            text-align: center;
+            padding: 40px;
+        }
+
+        #box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px #ff4d6d;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #ff4d6d;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="box">
+    <h1 id="title">Welcome to DOM Manipulation</h1>
+    <p id="para">
+        This paragraph explains how JavaScript can dynamically change
+        the content, style, and structure of a web page.
+    </p>
+    <button onclick="changeContent()">Click to Change Content</button>
+</div>
+
+<script>
+function changeContent() {
+    document.getElementById("title").innerHTML = "DOM Content Changed Successfully!";
+    document.getElementById("para").innerHTML =
+        "The DOM allows JavaScript to access and manipulate HTML elements dynamically.";
+    document.getElementById("box").style.background = "#ffe066";
+}
+</script>
+
+</body>
+</html>

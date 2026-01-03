@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create & Remove Elements</title>
+    <style>
+        body {
+            background: #0f2027;
+            color: #00ffcc;
+            text-align: center;
+            font-family: Courier New;
+            padding: 40px;
+        }
+
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Dynamic Element Creation</h1>
+<p>
+    JavaScript allows us to dynamically create and remove HTML elements
+    using DOM methods.
+</p>
+
+<button onclick="addPara()">Add Paragraph</button>
+<button onclick="removePara()">Remove Paragraph</button>
+
+<div id="container"></div>
+
+<script>
+function addPara() {
+    let p = document.createElement("p");
+    p.innerHTML = "This paragraph was dynamically created using JavaScript DOM.";
+    document.getElementById("container").appendChild(p);
+}
+
+function removePara() {
+    let div = document.getElementById("container");
+    if (div.lastChild) {
+        div.removeChild(div.lastChild);
+    }
+}
+</script>
+
+</body>
+</html>

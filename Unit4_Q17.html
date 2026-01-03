@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #43cea2, #185a9d);
+            font-family: Georgia;
+            text-align: center;
+            color: white;
+            padding: 40px;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        button {
+            padding: 12px 30px;
+            background: gold;
+            border-radius: 25px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>JavaScript Event Listener</h1>
+<p>
+    Event listeners allow JavaScript to respond to user actions such as
+    clicks, mouse movement, or keyboard input.
+</p>
+
+<button id="btn">Click Me</button>
+<p id="message"></p>
+
+<script>
+document.getElementById("btn").addEventListener("click", function() {
+    document.getElementById("message").innerHTML =
+        "🎉 Button Click Event Triggered Successfully using addEventListener!";
+});
+</script>
+
+</body>
+</html>

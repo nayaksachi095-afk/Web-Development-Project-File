@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Validation</title>
+
+<script>
+function validateForm() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+
+    if (name == "") {
+        alert("Name cannot be empty");
+        return false;
+    }
+
+    if (email == "") {
+        alert("Email cannot be empty");
+        return false;
+    }
+
+    alert("Form submitted successfully");
+    return true;
+}
+</script>
+</head>
+
+<body>
+
+<h2>User Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+    Name:
+    <input type="text" id="name"><br><br>
+
+    Email:
+    <input type="email" id="email"><br><br>
+
+    <input type="submit" value="Submit">
+</form>
+
+<p>
+This program demonstrates basic form validation using JavaScript.
+</p>
+
+</body>
+</html>
